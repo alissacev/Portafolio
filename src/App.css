@@ -1,0 +1,357 @@
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-size: 5.rem;
+  color: #0b1c36; 
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.cards-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+a.button {
+  display: inline-block;
+  background: #0b1c36;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+a.button:hover {
+  background: #142850;
+  transform: translateY(-2px);
+}
+
+/* 🔹 HEADER (nuevo bloque actualizado) */
+.hero-section {
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+
+.hero-title {
+  font-size: 6rem; /* 🔹 más grande */
+  font-family: "Poppins", sans-serif;
+  color: #0b1c36;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero-name {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+  color: #333;
+}
+
+.hero-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+  font-size: 1.7rem;
+}
+
+.hero-icons a {
+  color: #0b1c36;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-icons a:hover {
+  color: #142850;
+  transform: scale(1.1);
+}
+/* 🔹 FIN DEL BLOQUE DEL HEADER */
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-text h3 {
+  font-size: 2.5rem;
+  color: #0b1c36;
+  font-family: "Poppins", sans-serif;
+}
+
+.about-photo img {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-photo p {
+  margin-top: 20px;
+  font-size: 1rem;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: #0b1c36;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-logo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-links li a:hover {
+  color: #d6d6d6;
+  transform: translateY(-2px);
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #f5f5f5;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.contact-section {
+  padding: 80px 20px;
+  background-color: #fdfdfd;
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.section-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 2.2rem;
+  color: #0b1c36; /* navy blue */
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form label {
+  font-weight: 500;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: 1.5px solid #d6d6d6;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0b1c36;
+  outline: none;
+}
+
+.send-btn {
+  background-color: #0b1c36;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 12px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.send-btn:hover {
+  background-color: #142850;
+  transform: translateY(-2px);
+}
+
+.confirmation-text {
+  color: #0b1c36;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 15px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.cert-card {
+  text-align: center;
+  padding: 25px;
+}
+
+.cert-image {
+  width: 120px;
+  height: auto;
+  margin-bottom: 15px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.cert-card:hover .cert-image {
+  transform: scale(1.05);
+}
+
+.project-logo {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-logo {
+  transform: scale(1.05);
+}
+
+/* 🔹 RESPONSIVE DESIGN 🔹 */
+
+/* Pantallas medianas (tablets) */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-photo img {
+    width: 200px;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Pantallas pequeñas (celulares) */
+@media (max-width: 600px) {
+  /* HERO */
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-name {
+    font-size: 1.2rem;
+  }
+
+  .hero-icons {
+    gap: 15px;
+    font-size: 1.3rem;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    display: none; /* Ocultar menú por defecto */
+    flex-direction: column;
+    background-color: #0b1c36;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex; /* Mostrar cuando se active */
+  }
+
+  .nav-toggle {
+    display: block;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+  }
+
+  /* ABOUT */
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-photo img {
+    width: 180px;
+  }
+
+  /* PROJECTS y CERTIFICATES */
+  .card {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  /* CONTACT FORM */
+  .contact-form {
+    width: 100%;
+    padding: 0 10px;
+  }
+}
